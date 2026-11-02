@@ -1,0 +1,39 @@
+from tkinter import *
+from fonctions import scp_450 , g_freddy
+
+
+
+# creer une premiere fenetre
+window = Tk()
+
+# personnaliser fenetre
+window.title("Soundboard")
+window.geometry("720x480")
+window.resizable(False, False) #enlever le fullscreen
+
+window.config(background='#F0DFC7')
+
+#changer l'icone de l'appli
+window.iconbitmap('bgbg.ico')
+
+
+# creation des buttons
+SCP450 = Button(window, text="SCP 450",font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450, width= 10)
+
+G_freddy = Button(window, text="Golden Freddy",font =("Courrier",20), bg='green', fg='#F0DFC7', command=g_freddy)
+
+slender = Button(window, text="Slenderman",font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450)
+
+SON4 = Button(window, text="jumpscare",font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450,width=12)
+
+btn = Button(window, text = 'tkt pas',font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450,width = 10)
+
+# placement des buttons
+SCP450.grid(row=0, column=0, padx=20, pady=20)
+G_freddy.grid(row=0, column=1, padx=20, pady=20)
+slender.grid(row=1, column=0, padx=20, pady=20)
+SON4.grid(row=1, column=1, padx=20, pady=20)
+btn.grid(row=0, column= 2, padx=20,pady=20)
+
+# afficher
+window.mainloop()
