@@ -1,8 +1,6 @@
 from playsound3 import playsound
 
 
-
-
 def scp_450():
     playsound("SCP-450 Screamer Sound Effect.mp3")
 
