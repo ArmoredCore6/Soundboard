@@ -1,5 +1,5 @@
 from tkinter import *
-from fonctions import scp_450 , g_freddy, slenderman, c_moi
+from fonctions import scp_450 , g_freddy, slenderman, c_moi,slendytubbies
 
 
 
@@ -28,12 +28,15 @@ cmoi = Button(window, text="c'est moi",font =("Courrier",20), bg='green', fg='#F
 
 btn = Button(window, text = 'tkt pas',font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450,width = 10)
 
+tubbies = Button(window, text= "slendytubbies",font=("Courrier",20),bg='green', fg='#F0DFC7',command=slendytubbies,width=10)
+
 # placement des buttons
 SCP450.grid(row=0, column=0, padx=20, pady=20)
 G_freddy.grid(row=0, column=1, padx=20, pady=20)
 slender.grid(row=1, column=0, padx=20, pady=20)
 cmoi.grid(row=1, column=1, padx=20, pady=20)
 btn.grid(row=0, column= 2, padx=20,pady=20)
+tubbies.grid(row = 1, column=2, padx=20,pady=20)
 
 # afficher
 window.mainloop()

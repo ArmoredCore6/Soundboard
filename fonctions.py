@@ -12,3 +12,6 @@ def c_moi():
 
 def slenderman():
     playsound("Audio/Slender man sound effect.mp3")
+
+def slendytubbies():
+    playsound("Audio/Slendytubbies classic Tinky Winky scream full version EARRAPE!!!! 4.mp3")
