@@ -7,3 +7,8 @@ def scp_450():
 def g_freddy():
     playsound("Golden Freddy Jumpscare EARRAPE.mp3")
 
+def c_moi():
+    playsound("c moi meme.mp3")
+
+def slenderman():
+    playsound("Slender man sound effect.mp3")
