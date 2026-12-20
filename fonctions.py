@@ -24,3 +24,6 @@ def Minecraft_cave():
 
 def flightreacts():
     playsound("Audio/FlightReacts Screaming sound effect.mp3") 
+
+def flashbang():
+    playsound("Audio/Flashbang + gah dayum.mp3")

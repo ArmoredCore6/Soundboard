@@ -34,7 +34,7 @@ cave = Button(window, text="Minecraft Cave", font=("Courrier", 18), bg='green', 
 
 metal_pipe = Button(window, text="Metal Pipe", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=metal_pipe, width=14)
 
-btn9 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', width=12)
+flashbang = Button(window, text="Flashbang", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=flashbang, width=12)
 
 # placement des buttons
 SCP450.grid(row=0, column=0, padx=20, pady=20)
@@ -47,7 +47,7 @@ tubbies.grid(row = 1, column=2, padx=20,pady=20)
 
 cave.grid(row=2, column=0, padx=20, pady=20)
 metal_pipe.grid(row=2, column=1, padx=20, pady=20)
-btn9.grid(row=2, column=2, padx=20, pady=20)
+flashbang.grid(row=2, column=2, padx=20, pady=20)
 
     
 # afficher
