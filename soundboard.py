@@ -1,5 +1,5 @@
 from tkinter import *
-from fonctions import * # importation des sons dans le code principal
+import fonctions  # importation des sons dans le code principal
 import os
 import sys
 
@@ -17,9 +17,6 @@ window.geometry("720x480")
 window.resizable(False, False) #enlever le fullscreen
 window.config(background='#F0DFC7')
 
-#changer l'icone de l'appli
-window.iconbitmap('bgbg.ico')
-
 # Icône sécurisée pour PyInstaller
 icon_path = resource_path("bgbg.ico")
 if os.path.exists(icon_path):
@@ -27,23 +24,23 @@ if os.path.exists(icon_path):
 
 
 # creation des buttons
-SCP450 = Button(window, text="SCP 450",font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450, width= 10)
+SCP450 = Button(window, text="SCP 450",font =("Courrier",20), bg='green', fg='#F0DFC7', command=fonctions.scp450, width= 10)
 
-G_freddy = Button(window, text="Golden Freddy",font =("Courrier",20), bg='green', fg='#F0DFC7', command=g_freddy)
+G_freddy = Button(window, text="Golden Freddy",font =("Courrier",20), bg='green', fg='#F0DFC7', command=fonctions.g_freddy)
 
-slender = Button(window, text="Slenderman",font =("Courrier",20), bg='green', fg='#F0DFC7', command=slenderman)
+slender = Button(window, text="Slenderman",font =("Courrier",20), bg='green', fg='#F0DFC7', command=fonctions.slenderman)
 
-cmoi = Button(window, text="c'est moi",font =("Courrier",20), bg='green', fg='#F0DFC7', command=c_moi,width=12)
+cmoi = Button(window, text="c'est moi",font =("Courrier",20), bg='green', fg='#F0DFC7', command=fonctions.c_moi,width=12)
 
-flightreacts = Button(window, text = 'flight screams',font =("Courrier",20), bg='green', fg='#F0DFC7', command=flightreacts,width = 10)
+flightreacts = Button(window, text = 'flight screams',font =("Courrier",20), bg='green', fg='#F0DFC7', command=fonctions.flightreacts,width = 10)
  
-tubbies = Button(window, text= "slendytubbies",font=("Courrier",20),bg='green', fg='#F0DFC7',command=slendytubbies,width=10)
+tubbies = Button(window, text= "slendytubbies",font=("Courrier",20),bg='green', fg='#F0DFC7',command=fonctions.slendytubbies,width=10)
 
-cave = Button(window, text="Minecraft Cave", font=("Courrier", 18), bg='green', fg='#F0DFC7',command=Minecraft_cave,width=12)
+cave = Button(window, text="Minecraft Cave", font=("Courrier", 18), bg='green', fg='#F0DFC7',command=fonctions.Minecraft_cave,width=12)
 
-metal_pipe = Button(window, text="Metal Pipe", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=metal_pipe, width=14)
+metal_pipe = Button(window, text="Metal Pipe", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=fonctions.metal_pipe, width=14)
 
-flashbang = Button(window, text="Flashbang", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=flashbang, width=12)
+btn_flashbang = Button(window, text="Flashbang", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=fonctions.flashbang, width=12)
 
 # placement des buttons
 SCP450.grid(row=0, column=0, padx=20, pady=20)
@@ -56,7 +53,7 @@ tubbies.grid(row = 1, column=2, padx=20,pady=20)
 
 cave.grid(row=2, column=0, padx=20, pady=20)
 metal_pipe.grid(row=2, column=1, padx=20, pady=20)
-flashbang.grid(row=2, column=2, padx=20, pady=20)
+btn_flashbang.grid(row=2, column=2, padx=20, pady=20)
 
     
 # afficher
