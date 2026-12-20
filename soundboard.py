@@ -1,6 +1,7 @@
 from tkinter import *
 from fonctions import * # importation des sons dans le code principal
-
+import os
+import sys
 
 
 # creer une premiere fenetre
