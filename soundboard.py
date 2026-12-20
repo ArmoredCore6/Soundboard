@@ -1,5 +1,5 @@
 from tkinter import *
-from fonctions import *
+from fonctions import * # importation des sons dans le code principal
 
 
 
