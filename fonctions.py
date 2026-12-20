@@ -2,7 +2,7 @@ import os
 import sys
 from playsound3 import playsound
 
-
+# Fonction pour obtenir le chemin absolu des ressources, compatible avec PyInstaller
 def resource_path(relative_path: str) -> str:
     base_path = getattr(
         sys,

@@ -3,6 +3,7 @@ import fonctions  # importation des sons dans le code principal
 import os
 import sys
 
+# Fonction pour obtenir le chemin absolu des ressources, compatible avec PyInstaller
 def resource_path(relative_path: str) -> str:
     base_path = getattr(sys, "_MEIPASS", os.path.abspath("."))
     return os.path.join(base_path, relative_path)
