@@ -30,9 +30,9 @@ flightreacts = Button(window, text = 'flight screams',font =("Courrier",20), bg=
  
 tubbies = Button(window, text= "slendytubbies",font=("Courrier",20),bg='green', fg='#F0DFC7',command=slendytubbies,width=10)
 
-btn7 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', width=12)
+cave = Button(window, text="Minecraft Cave", font=("Courrier", 18), bg='green', fg='#F0DFC7',command=Minecraft_cave,width=12)
 
-btn8 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', width=14)
+metal_pipe = Button(window, text="Metal Pipe", font=("Courrier", 18), bg='green', fg='#F0DFC7', command=metal_pipe, width=14)
 
 btn9 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', width=12)
 
@@ -40,16 +40,14 @@ btn9 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', 
 SCP450.grid(row=0, column=0, padx=20, pady=20)
 G_freddy.grid(row=0, column=1, padx=20, pady=20)
 slender.grid(row=1, column=0, padx=20, pady=20)
+
 cmoi.grid(row=1, column=1, padx=20, pady=20)
 flightreacts.grid(row=0, column= 2, padx=20,pady=20)
 tubbies.grid(row = 1, column=2, padx=20,pady=20)
 
-
-btn7.grid(row=2, column=0, padx=20, pady=20)
-btn8.grid(row=2, column=1, padx=20, pady=20)
+cave.grid(row=2, column=0, padx=20, pady=20)
+metal_pipe.grid(row=2, column=1, padx=20, pady=20)
 btn9.grid(row=2, column=2, padx=20, pady=20)
-
-
 
     
 # afficher
