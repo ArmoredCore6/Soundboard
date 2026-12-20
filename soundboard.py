@@ -3,6 +3,10 @@ from fonctions import * # importation des sons dans le code principal
 import os
 import sys
 
+def resource_path(relative_path: str) -> str:
+    base_path = getattr(sys, "_MEIPASS", os.path.abspath("."))
+    return os.path.join(base_path, relative_path)
+
 
 # creer une premiere fenetre
 window = Tk()
@@ -11,11 +15,15 @@ window = Tk()
 window.title("Soundboard")
 window.geometry("720x480")
 window.resizable(False, False) #enlever le fullscreen
-
 window.config(background='#F0DFC7')
 
 #changer l'icone de l'appli
 window.iconbitmap('bgbg.ico')
+
+# Icône sécurisée pour PyInstaller
+icon_path = resource_path("bgbg.ico")
+if os.path.exists(icon_path):
+    window.iconbitmap(icon_path)
 
 
 # creation des buttons
