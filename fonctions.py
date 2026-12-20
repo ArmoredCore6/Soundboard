@@ -15,3 +15,12 @@ def slenderman():
 
 def slendytubbies():
     playsound("Audio/Slendytubbies classic Tinky Winky scream full version EARRAPE!!!! 4.mp3")
+
+def metal_pipe():
+    playsound("Audio/metal pipe MAX EARRAPE.mp3")
+
+def Minecraft_cave():
+    playsound("Audio/Minecraft - Cave 5 - Gaming Sound Effect Minecraft (HD) Sound Effects.mp3")
+
+def flightreacts():
+    playsound("Audio/FlightReacts Screaming sound effect.mp3") 

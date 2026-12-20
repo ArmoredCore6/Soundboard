@@ -1,5 +1,5 @@
 from tkinter import *
-from fonctions import scp_450 , g_freddy, slenderman, c_moi,slendytubbies
+from fonctions import *
 
 
 
@@ -26,8 +26,8 @@ slender = Button(window, text="Slenderman",font =("Courrier",20), bg='green', fg
 
 cmoi = Button(window, text="c'est moi",font =("Courrier",20), bg='green', fg='#F0DFC7', command=c_moi,width=12)
 
-btn = Button(window, text = 'tkt pas',font =("Courrier",20), bg='green', fg='#F0DFC7', command=scp_450,width = 10)
-
+flightreacts = Button(window, text = 'flight screams',font =("Courrier",20), bg='green', fg='#F0DFC7', command=flightreacts,width = 10)
+ 
 tubbies = Button(window, text= "slendytubbies",font=("Courrier",20),bg='green', fg='#F0DFC7',command=slendytubbies,width=10)
 
 btn7 = Button(window, text="", font=("Courrier", 18), bg='green', fg='#F0DFC7', width=12)
@@ -41,7 +41,7 @@ SCP450.grid(row=0, column=0, padx=20, pady=20)
 G_freddy.grid(row=0, column=1, padx=20, pady=20)
 slender.grid(row=1, column=0, padx=20, pady=20)
 cmoi.grid(row=1, column=1, padx=20, pady=20)
-btn.grid(row=0, column= 2, padx=20,pady=20)
+flightreacts.grid(row=0, column= 2, padx=20,pady=20)
 tubbies.grid(row = 1, column=2, padx=20,pady=20)
 
 
